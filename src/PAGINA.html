@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+    <meta charset = "UTF-8">
+    <head>
+    <title>CONTROL DE VENTILADOR</title>
+    <style>
+        body{
+            background-color: #ecf0f1;
+            text-align: center;
+        }
+        .titulo{
+            font-family: Arial,Black;
+            color: #2c3e50;
+        }
+        .boton{
+            height: 60px;
+            width: 180px;
+            border: 1px solid black;
+            border-radius: 15px;
+        }
+        .off{
+            background-color: #c0392b;
+        }
+        .low{
+            background-color: #2980b9;
+        }
+        .medium{
+            background-color: #27ae60;
+
+        }
+        .high{
+            background-color: #f39c12;
+        }
+    </style>
+    <body>
+        <h1 class="titulo">CONTROL DE VENTILADOR</h1>
+        <span>Velocidad Actual:<b> XXXX</b></span>
+        <div><a href="/off"><button class="boton off">Apagado</button></a></div>
+        <div><a href="/low"><button class="boton low">Baja</button></a></div>
+        <div><a href="/medium"><button class="boton medium">Media</button></a></div>
+        <div><a href="/high"><button class="boton high">Alta</button></a></div> 
+    </body>
+    </head>
+</html>
